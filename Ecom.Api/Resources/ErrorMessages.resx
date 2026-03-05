@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <!-- Domain Errors -->
+    <data name="User.UserNotFound" xml:space="preserve">
+      <value>User not found</value>
+    </data>
+    <data name="User.UserInactive" xml:space="preserve">
+      <value>User is inactive</value>
+    </data>
+    <data name="User.FailedToCreateUser" xml:space="preserve">
+      <value>Failed to create user</value>
+    </data>
+    <data name="User.EmailAlreadyExists" xml:space="preserve">
+      <value>Email is already registered</value>
+    </data>
+    <data name="User.EmailNotFound" xml:space="preserve">
+      <value>Email not found</value>
+    </data>
+    <data name="User.EmailNotConfirmed" xml:space="preserve">
+      <value>Email has not been confirmed</value>
+    </data>
+    <data name="User.EmailAlreadyConfirmed" xml:space="preserve">
+      <value>Email has already been confirmed</value>
+    </data>
+    <data name="Authentication.InvalidPassword" xml:space="preserve">
+      <value>Incorrect password. You have {remainingAttempts} remaining attempt(s).</value>
+    </data>
+    
+    <!-- Validation Errors -->
+    <data name="User.EmailRequired" xml:space="preserve">
+      <value>Email is required</value>
+    </data>
+    <data name="User.EmailInvalidFormat" xml:space="preserve">
+      <value>Email '{0}' has invalid format</value>
+    </data>
+    <data name="User.PasswordRequired" xml:space="preserve">
+      <value>Password is required</value>
+    </data>
+    <data name="User.PasswordTooShort" xml:space="preserve">
+      <value>Password must be at least {0} characters long</value>
+    </data>
+
+
+    
+    <!-- Error Type Titles -->
+    <data name="Validation" xml:space="preserve">
+      <value>Validation Error</value>
+    </data>
+    <data name="NotFound" xml:space="preserve">
+      <value>Not Found</value>
+    </data>
+    <data name="Conflict" xml:space="preserve">
+      <value>Conflict</value>
+    </data>
+    <data name="Unauthorized" xml:space="preserve">
+      <value>Unauthorized</value>
+    </data>
+    <data name="Forbidden" xml:space="preserve">
+      <value>Forbidden</value>
+    </data>
+    <data name="Failure" xml:space="preserve">
+      <value>Internal Server Error</value>
+    </data>
+</root>

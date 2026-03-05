@@ -1,0 +1,19 @@
+{
+  "files.exclude": {
+    "**/bin/**": true,
+    "**/obj": true,
+    "**/binDebug": true,
+    "**/binRelease": true,
+    "**/BuildHost-*": true,
+    "**/.vs": true
+  },
+  "editor.formatOnSave": true,
+  "[csharp]": {
+    "editor.defaultFormatter": "ms-dotnettools.csharp",
+    "editor.formatOnSave": true,
+    "editor.detectIndentation": false,
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true
+  },
+  "omnisharp.enableEditorConfigSupport": true
+}

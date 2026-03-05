@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <!-- User Errors -->
+    <data name="User.UserNotFound" xml:space="preserve">
+      <value>Không tìm thấy người dùng</value>
+    </data>
+    <data name="User.UserInactive" xml:space="preserve">
+      <value>Người dùng không hoạt động</value>
+    </data>
+    <data name="User.FailedToCreateUser" xml:space="preserve">
+      <value>Tạo người dùng thất bại</value>
+    </data>
+    <data name="User.AlreadyExists" xml:space="preserve">
+      <value>Tài khoản đã tồn tại</value>
+    </data>
+    <data name="User.EmailAlreadyExists" xml:space="preserve">
+      <value>Email đã được đăng ký</value>
+    </data>
+    <data name="User.EmailNotFound" xml:space="preserve">
+      <value>Không tìm thấy email</value>
+    </data>
+    <data name="User.EmailNotConfirmed" xml:space="preserve">
+      <value>Email chưa được xác nhận</value>
+    </data>
+    <data name="User.EmailAlreadyConfirmed" xml:space="preserve">
+      <value>Email đã được xác nhận</value>
+    </data>
+    
+    <!-- Validation Errors -->
+    <data name="User.EmailRequired" xml:space="preserve">
+      <value>Email là bắt buộc</value>
+    </data>
+    <data name="User.EmailInvalidFormat" xml:space="preserve">
+      <value>Email '{0}' có định dạng không hợp lệ</value>
+    </data>
+    <data name="User.PasswordRequired" xml:space="preserve">
+      <value>Mật khẩu là bắt buộc</value>
+    </data>
+    <data name="User.PasswordTooShort" xml:space="preserve">
+      <value>Mật khẩu phải có ít nhất {0} ký tự</value>
+    </data>
+    
+    <!-- Error Type Titles -->
+    <data name="Validation" xml:space="preserve">
+      <value>Lỗi Xác Thực</value>
+    </data>
+    <data name="NotFound" xml:space="preserve">
+      <value>Không Tìm Thấy</value>
+    </data>
+    <data name="Conflict" xml:space="preserve">
+      <value>Xung Đột</value>
+    </data>
+    <data name="Unauthorized" xml:space="preserve">
+      <value>Không Có Quyền</value>
+    </data>
+    <data name="Forbidden" xml:space="preserve">
+      <value>Bị Cấm</value>
+    </data>
+    <data name="Failure" xml:space="preserve">
+      <value>Lỗi Máy Chủ</value>
+    </data>
+</root>
